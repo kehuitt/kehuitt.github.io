@@ -27,7 +27,7 @@
     {% unless page.url == '/' or page.hide_heading %}<div class="document-heading"><p class="eyebrow">{% if page.collection == 'publications' %}Publication{% elsif page.collection == 'portfolio' %}Research project{% else %}Kehui Tan{% endif %}</p><h1>{{ page.title | escape }}</h1></div>{% endunless %}
     <div class="page-content">{{ content }}</div>
   </main>
-  <footer class="site-footer"><span>© {{ site.time | date: '%Y' }} Kehui Tan</span><span><a href="{{ site.author.googlescholar | escape }}">Scholar</a><a href="https://github.com/kehuitt">GitHub</a></span></footer>
+  <footer class="site-footer"><span>© {{ site.time | date: '%Y' }} Kehui Tan</span><span><a href="{{ site.author.googlescholar | escape }}">{% include link-icon.html icon="scholar" %}Scholar</a><a href="https://github.com/kehuitt">{% include link-icon.html icon="github" %}GitHub</a></span></footer>
 </div>
 </body>
 </html>

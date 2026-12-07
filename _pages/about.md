@@ -11,11 +11,14 @@ excerpt: Master's student at Peking University, PKU-HRI. Multimodal AI, large la
 ---
 
 <section class="hero">
+  <div class="hero-copy">
   <p class="eyebrow">Multimodal AI · Large Language Models · Embodied AI</p>
   <h1>Kehui Tan</h1>
   <p class="intro">I am a master's student at <a href="https://english.pku.edu.cn/">Peking University</a>, interested in multimodal AI, large language models, and embodied AI.</p>
   <p class="bio">At <a href="https://robotics.pkusz.edu.cn/en">PKU-HRI</a>, I am advised by <a href="https://robotics.pkusz.edu.cn/team/leaderENG/">Prof. Hong Liu</a>. Previously, I studied Artificial Intelligence at South China Normal University. I welcome research discussions and opportunities for collaboration. Please feel free to reach out at <a href="mailto:kehui.tt@gmail.com">kehui.tt@gmail.com</a>.</p>
-  <div class="profile-links"><a class="profile-link" href="https://scholar.google.com/citations?user=ZvQiaNAAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a><a class="profile-link" href="https://github.com/kehuitt">GitHub <span aria-hidden="true">↗</span></a></div>
+  <div class="profile-links"><a class="profile-link" href="https://scholar.google.com/citations?user=ZvQiaNAAAAAJ&amp;hl=en">{% include link-icon.html icon="scholar" %}Google Scholar <span aria-hidden="true">↗</span></a><a class="profile-link" href="https://github.com/kehuitt">{% include link-icon.html icon="github" %}GitHub <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <figure class="hero-portrait"><img src="{{ '/images/kehui-tan.jpg' | relative_url }}" alt="Kehui Tan at an aquarium" width="1280" height="960" decoding="async"></figure>
 </section>
 <section aria-labelledby="selected-heading">
   <div class="section-heading"><h2 id="selected-heading">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">Publications →</a></div>
