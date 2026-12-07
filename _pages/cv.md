@@ -32,6 +32,8 @@ Multimodal AI, large language models, and embodied AI. Related experience includ
 
 ## Publications
 
+<p class="publication-note"><sup>*</sup> Equal contribution.</p>
+
 {% include publication-list.html status="published" %}
 
 ## Profiles

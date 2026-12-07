@@ -22,6 +22,7 @@ excerpt: Master's student at Peking University, PKU-HRI. Multimodal AI, large la
 </section>
 <section aria-labelledby="selected-heading">
   <div class="section-heading"><h2 id="selected-heading">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">Publications →</a></div>
+  <p class="publication-note"><sup>*</sup> Equal contribution.</p>
   {% include publication-list.html status="published" selected=true %}
 </section>
 <section class="focus-section" aria-labelledby="focus-heading">

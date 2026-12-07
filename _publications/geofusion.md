@@ -13,6 +13,9 @@ authors:
 - Ying Zhu
 - Kehui Tan
 - Hong Liu
+equal_contributors:
+- Ying Zhu
+- Kehui Tan
 authorship: Co-first author
 selected: true
 display_order: 1
