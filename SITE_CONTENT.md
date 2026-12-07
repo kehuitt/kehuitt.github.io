@@ -12,7 +12,7 @@ Education and current affiliation come from the owner's statement: Peking Univer
 
 Local build: `bundle install`, then `bundle exec jekyll build`. The existing Academic Pages layouts, assets, and Gemfile are retained. The author's scholarly and GitHub profiles are distinct from the site's template attribution in the footer.
 
-The website uses `_layouts/research.html` and `assets/css/research.css` for a self-contained single-column design, without the Academic Pages sidebar, external fonts, or JavaScript. ACAIT, CHIP, and carbon-price forecasting are excluded from the website publication collection. The homepage, Publications, and legacy CV contain only the five retained published works. Navigation contains About and Publications; there is no duplicated header name. The pure-white design uses image-first rows and inline venue/year labels.
+The website uses `_layouts/research.html` and `assets/css/research.css` for a self-contained single-column design, without the Academic Pages sidebar, external fonts, or JavaScript. ACAIT, CHIP, and carbon-price forecasting are excluded from the website publication collection. The homepage, Publications, and legacy CV contain only the five retained published works. Navigation contains About and Publications; there is no duplicated header name. The warm-neutral design uses individual publication cards, complete method figures, and blue-green venue/year badges.
 
 ## Paper reading notes and citations
 
